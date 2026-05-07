@@ -52,13 +52,36 @@
 .curar{
     padding: 0px 5px ;
     border-radius: 12px;
+    background: rgb(35, 35, 192);
+    height: 50px;
+    display:flex;
+    width: 195px;
+    justify-content: center;
+    color: aliceblue;
+}
+.curar:hover{
+    padding: 0px 5px ;
+    border-radius: 12px;
     background: var(--color-grey-800, #1c4cb4);
     height: 50px;
     display:flex;
     width: 195px;
     justify-content: center;
+    cursor: pointer;
+    color: aliceblue;
 }
 .dano{
+     padding: 0px 5px ;
+    border-radius: 12px;
+    background: rgb(35, 35, 192);
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+
+}
+.dano:hover{
      padding: 0px 5px ;
     border-radius: 12px;
     background: var(--color-grey-800, #1c4cb4);
@@ -66,6 +89,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    cursor: pointer;
+    color: aliceblue;
 }
 .button{
     display: flex;
@@ -75,11 +100,23 @@
 .nivel{
     padding: 0px 5px ;
     border-radius: 12px;
+    background: rgb(35, 35, 192);
+    height: 50px;
+    display: flex;
+    width: 195px;
+    justify-content: center;
+    color: aliceblue;
+}
+.nivel:hover{
+    padding: 0px 5px ;
+    border-radius: 12px;
     background: var(--color-grey-800, #1c4cb4);
     height: 50px;
     display: flex;
     width: 195px;
     justify-content: center;
+    cursor: pointer;
+    color: aliceblue;
 }
 .historico{
     color: rgb(0, 100, 139);
