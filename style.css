@@ -1,0 +1,99 @@
+.container {
+    display: flex;
+    width: 400px;
+    padding: 33px 40px 40px 40px;
+    flex-direction: column;
+    gap: 24px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background: var(--color-grey-800, #1F1F1F);
+    height: 600px;
+    margin: 200px auto;
+}
+.primeiro{
+    color: rgb(35, 35, 192);
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+.status{
+    display: flex;
+    justify-content:space-between;
+    margin-bottom: 10px;
+    font-size: 22px;
+    display: flex;
+     align-items: center;
+     color: aliceblue;
+}
+.linha{
+    background-color: rgb(35, 35, 192);
+    border-radius: 15px;
+    border: 0px 40px;
+    width: 400px;
+    height: 5px;
+}
+.Nivel{
+    
+    padding: 0px 5px ;
+    border-radius: 12px;
+    background: var(--color-grey-800, #1c4cb4);
+    height: 40px;
+    display: flex;
+    align-items: center;
+    color: aliceblue;
+}
+.vida{
+    background-color:  #1c4cb4;
+    border-radius: 15px;
+    border: 0px 40px;
+    width: 400px;
+    height: 40px;
+}
+.curar{
+    padding: 0px 5px ;
+    border-radius: 12px;
+    background: var(--color-grey-800, #1c4cb4);
+    height: 50px;
+    display:flex;
+    width: 195px;
+    justify-content: center;
+}
+.dano{
+     padding: 0px 5px ;
+    border-radius: 12px;
+    background: var(--color-grey-800, #1c4cb4);
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.button{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.nivel{
+    padding: 0px 5px ;
+    border-radius: 12px;
+    background: var(--color-grey-800, #1c4cb4);
+    height: 50px;
+    display: flex;
+    width: 195px;
+    justify-content: center;
+}
+.historico{
+    color: rgb(0, 100, 139);
+}
+.vermelho{
+    color: #b41c1c;
+}
+.verde{
+    color: green;
+}
+.atras{
+    background-color: rgb(35, 35, 192);
+    border-radius: 15px;
+    border: 0px 40px;
+    width: 200px;
+    height: 40px;
+}
